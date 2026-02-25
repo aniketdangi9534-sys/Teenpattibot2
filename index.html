@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Bid Mini App</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body style="text-align:center;font-family:sans-serif;">
+
+  <h2>🚀 Bid Mini App</h2>
+
+  <input id="bidname" placeholder="Bid Name"><br><br>
+  <input id="bidvalue" placeholder="Bid Value"><br><br>
+
+  <button onclick="saveBid()">Create Bid</button>
+
+  <script>
+    function saveBid(){
+      let name = document.getElementById("bidname").value;
+      let value = document.getElementById("bidvalue").value;
+      alert("Bid Created: " + name + " = " + value);
+    }
+  </script>
+
+</body>
+</html>
